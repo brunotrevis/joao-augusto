@@ -1,0 +1,24 @@
+Coloque os seguintes arquivos nesta pasta (assets/):
+
+1. joao-hero.jpg
+   → Foto do João Augusto na seção HERO (topo do site)
+   → Recomendado: a primeira foto enviada (João olhando para a câmera, regata J.A CREW)
+   → Proporção ideal: 4:5 (vertical) | Tamanho mín.: 800 × 1000 px
+
+2. joao-sobre.jpg
+   → Foto do João Augusto na seção SOBRE MIM
+   → Recomendado: a segunda foto enviada (João olhando para baixo)
+   → Proporção ideal: 4:5 (vertical) | Tamanho mín.: 800 × 1000 px
+
+3. logo-ja-crew.png
+   → Logo "J.A CREW" para destaque na seção MÉTODO J.A CREW
+   → Recomendado: a versão horizontal do logo (J.A à esquerda, CREW à direita)
+   → Fundo transparente (PNG)
+
+4. favicon.png
+   → Ícone que aparece na aba do navegador
+   → Recomendado: a versão quadrada/empilhada do logo J.A CREW
+   → Tamanho ideal: 512 × 512 px (fundo transparente ou cor sólida)
+
+Os nomes precisam ser EXATAMENTE estes (em minúsculas, com hífen) para o site reconhecer.
+Se algum arquivo não estiver presente, o site mostra automaticamente um placeholder amigável.

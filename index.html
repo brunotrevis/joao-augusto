@@ -1,0 +1,1935 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>João Augusto | Personal Trainer em Guarapuava — Especialista em Treino Feminino</title>
+<meta name="description" content="Personal Trainer em Guarapuava-PR especialista em treino feminino e hipertrofia. Consultoria online e presencial, planilhas personalizadas e mentoria para profissionais." />
+<meta name="keywords" content="personal trainer Guarapuava, treino feminino, consultoria online, hipertrofia, glúteos, João Augusto" />
+<meta name="author" content="João Augusto" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="João Augusto | Personal Trainer em Guarapuava" />
+<meta property="og:description" content="Consultoria online e presencial para mulheres que querem resultados reais — com método, ciência e acompanhamento próximo." />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:site_name" content="João Augusto Personal" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="João Augusto | Personal Trainer em Guarapuava" />
+<meta name="twitter:description" content="Consultoria online e presencial para mulheres que querem resultados reais." />
+
+<!-- Favicon (J.A CREW logo vertical) -->
+<link rel="icon" type="image/png" href="assets/Logo%20Vertical%20Laranja.png" />
+<link rel="apple-touch-icon" href="assets/Logo%20Vertical%20Laranja.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,900;1,500&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================
+   RESET & VARIABLES
+============================================ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0d0d0d;
+  --bg-alt-1: #111111;
+  --bg-alt-2: #161616;
+  --bg-footer: #080808;
+  --primary: #9B5DE5;
+  --primary-dark: #7a45c2;
+  --primary-light: #b585ee;
+  --gold: #C9A84C;
+  --gold-light: #e0c26a;
+  --white: #f5f5f5;
+  --gray: #9a9a9a;
+  --gray-dark: #444;
+  --whats: #25D366;
+  --gradient-border: linear-gradient(135deg, #9B5DE5 0%, #C9A84C 100%);
+  --font-display: 'Montserrat', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --shadow-purple: 0 10px 40px -10px rgba(155, 93, 229, 0.35);
+  --shadow-card: 0 8px 30px rgba(0,0,0,0.35);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--white);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+ul { list-style: none; }
+
+/* ============================================
+   UTIL
+============================================ */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+section {
+  padding: 5rem 0;
+  position: relative;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  font-weight: 900;
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+  color: var(--gray);
+  font-size: 1.05rem;
+  max-width: 640px;
+  margin-bottom: 3rem;
+}
+
+.section-header { text-align: center; margin-bottom: 3rem; }
+.section-header h2 { margin-bottom: 0.75rem; }
+.section-header p { color: var(--gray); max-width: 640px; margin: 0 auto; }
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(155, 93, 229, 0.1);
+  border: 1px solid rgba(155, 93, 229, 0.4);
+  color: var(--primary-light);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.5rem 1rem;
+  border-radius: 99px;
+  margin-bottom: 1.25rem;
+}
+
+.badge.gold {
+  background: rgba(201, 168, 76, 0.1);
+  border-color: rgba(201, 168, 76, 0.45);
+  color: var(--gold-light);
+}
+
+/* Botões */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.95rem 1.75rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 6px 20px -8px rgba(155, 93, 229, 0.6);
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+  transform: scale(1.03);
+  box-shadow: var(--shadow-purple);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--white);
+  border: 1.5px solid rgba(255,255,255,0.2);
+}
+
+.btn-outline:hover {
+  border-color: var(--primary);
+  color: var(--primary-light);
+  transform: scale(1.03);
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: #1a1500;
+  box-shadow: 0 6px 20px -8px rgba(201, 168, 76, 0.5);
+}
+
+.btn-gold:hover {
+  background: var(--gold-light);
+  transform: scale(1.03);
+}
+
+.btn-block { width: 100%; }
+
+/* Card com borda gradiente */
+.gradient-border {
+  position: relative;
+  background: var(--bg-alt-1);
+  border-radius: 14px;
+  box-shadow: var(--shadow-card);
+}
+
+.gradient-border::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+  padding: 1px;
+  background: var(--gradient-border);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* Animações reveal */
+.hidden { opacity: 0; transform: translateY(40px); }
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+/* Hero word stagger */
+.word { display: inline-block; opacity: 0; transform: translateY(20px); transition: opacity 0.5s ease, transform 0.5s ease; }
+.word.show { opacity: 1; transform: translateY(0); }
+
+/* ============================================
+   HEADER
+============================================ */
+.header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  padding: 1rem 0;
+  transition: background 0.3s ease, padding 0.3s ease, backdrop-filter 0.3s ease;
+}
+
+.header.scrolled {
+  background: rgba(13, 13, 13, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  padding: 0.75rem 0;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 1.5rem;
+  letter-spacing: -0.04em;
+  background: var(--gradient-border);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 1.75rem;
+  align-items: center;
+}
+
+.nav-menu a {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--white);
+  opacity: 0.85;
+  transition: color 0.2s, opacity 0.2s;
+}
+
+.nav-menu a:hover { opacity: 1; color: var(--primary-light); }
+
+.nav-right { display: flex; align-items: center; gap: 1rem; }
+
+.btn-whats-header {
+  background: rgba(37, 211, 102, 0.12);
+  border: 1px solid rgba(37, 211, 102, 0.35);
+  color: #4ade80;
+  padding: 0.55rem 1rem;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: all 0.25s;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.btn-whats-header:hover {
+  background: rgba(37, 211, 102, 0.2);
+  transform: scale(1.05);
+}
+
+.hamburger {
+  display: none;
+  width: 32px;
+  height: 32px;
+  position: relative;
+  z-index: 1100;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  position: absolute;
+  height: 2px;
+  width: 100%;
+  background: var(--white);
+  border-radius: 2px;
+  left: 0;
+  transition: all 0.35s ease;
+}
+
+.hamburger span:nth-child(1) { top: 8px; }
+.hamburger span:nth-child(2) { top: 15px; }
+.hamburger span:nth-child(3) { top: 22px; }
+
+.hamburger.active span:nth-child(1) { top: 15px; transform: rotate(45deg); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { top: 15px; transform: rotate(-45deg); }
+
+/* Mobile overlay menu */
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  background: rgba(10,10,10,0.97);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  z-index: 1050;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  transform: translateX(100%);
+  transition: transform 0.45s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.mobile-menu.active { transform: translateX(0); }
+
+.mobile-menu a {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: var(--white);
+  letter-spacing: -0.02em;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.mobile-menu.active a {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.mobile-menu.active a:nth-child(1) { transition-delay: 0.15s; }
+.mobile-menu.active a:nth-child(2) { transition-delay: 0.2s; }
+.mobile-menu.active a:nth-child(3) { transition-delay: 0.25s; }
+.mobile-menu.active a:nth-child(4) { transition-delay: 0.3s; }
+.mobile-menu.active a:nth-child(5) { transition-delay: 0.35s; }
+.mobile-menu.active a:nth-child(6) { transition-delay: 0.4s; }
+.mobile-menu.active a:nth-child(7) { transition-delay: 0.45s; }
+.mobile-menu.active a:nth-child(8) { transition-delay: 0.5s; }
+
+/* ============================================
+   HERO
+============================================ */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 6rem;
+  padding-bottom: 4rem;
+  background: radial-gradient(ellipse 80% 50% at 50% 0%, rgba(155, 93, 229, 0.12), transparent 70%);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(155, 93, 229, 0.2), transparent 60%);
+  top: 20%;
+  right: -100px;
+  filter: blur(60px);
+  z-index: 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 55% 45%;
+  align-items: center;
+  gap: 3rem;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content { display: flex; flex-direction: column; gap: 1.25rem; }
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.hero h1 .highlight {
+  background: linear-gradient(135deg, var(--primary-light) 0%, var(--gold) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-sub {
+  color: var(--gray);
+  font-size: 1.05rem;
+  max-width: 540px;
+  line-height: 1.65;
+}
+
+.hero-ctas {
+  display: flex;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+.stat-block { text-align: left; }
+.stat-block .num {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  background: linear-gradient(135deg, var(--primary-light) 0%, var(--gold) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  line-height: 1;
+}
+.stat-block .label {
+  color: var(--gray);
+  font-size: 0.78rem;
+  margin-top: 0.35rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.hero-photo {
+  position: relative;
+  aspect-ratio: 4/5;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow-purple), 0 30px 60px -20px rgba(0,0,0,0.6);
+}
+
+.hero-photo::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  padding: 2px;
+  background: var(--gradient-border);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.hero-photo img,
+.sobre-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.hero-photo .img-placeholder,
+.sobre-photo .img-placeholder {
+  width: 100%;
+  height: 100%;
+  background:
+    linear-gradient(135deg, rgba(155, 93, 229, 0.15) 0%, rgba(201, 168, 76, 0.1) 100%),
+    linear-gradient(45deg, #1a1a1a 25%, #222 25%, #222 50%, #1a1a1a 50%, #1a1a1a 75%, #222 75%, #222);
+  background-size: cover, 40px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gray);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1rem;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* ============================================
+   SOBRE
+============================================ */
+.sobre { background: var(--bg-alt-1); }
+
+.sobre-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.sobre-photo {
+  position: relative;
+  aspect-ratio: 4/5;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow-purple);
+}
+
+.sobre-photo::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+  padding: 1.5px;
+  background: var(--gradient-border);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.sobre-photo .img-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #1c1c1c 0%, #252525 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gray);
+  font-family: var(--font-display);
+  text-align: center;
+  padding: 1rem;
+}
+
+.sobre-content p {
+  color: #ccc;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.credentials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1.5rem 0;
+}
+
+.pill {
+  background: rgba(155, 93, 229, 0.08);
+  border: 1px solid rgba(155, 93, 229, 0.25);
+  padding: 0.45rem 0.9rem;
+  border-radius: 99px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #ddd;
+}
+
+.counters {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: rgba(255,255,255,0.02);
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.counter-item { text-align: center; }
+.counter-item .counter {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(1.5rem, 3.2vw, 2.2rem);
+  color: var(--gold);
+  line-height: 1;
+}
+.counter-item .label {
+  color: var(--gray);
+  font-size: 0.75rem;
+  margin-top: 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ============================================
+   CONSULTORIA
+============================================ */
+.consultoria { background: var(--bg); }
+
+.feature-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0 3rem;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.85rem 1rem;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(155, 93, 229, 0.15);
+  border-radius: 10px;
+}
+
+.feature-item .check {
+  width: 24px; height: 24px;
+  border-radius: 50%;
+  background: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: white;
+  flex-shrink: 0;
+}
+
+.feature-item span:last-child { font-size: 0.93rem; color: #e0e0e0; }
+
+.cards-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+}
+
+.result-card {
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--bg-alt-2);
+  position: relative;
+  transition: transform 0.3s ease;
+  border: 1px solid rgba(155, 93, 229, 0.12);
+}
+
+.result-card:hover { transform: translateY(-4px); }
+
+.result-card .img-box {
+  aspect-ratio: 4/5;
+  background: linear-gradient(135deg, #181818 0%, #242424 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gray);
+  font-size: 0.85rem;
+  text-align: center;
+  padding: 1rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.result-card .img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.result-card:hover .img-box img { transform: scale(1.05); }
+
+.result-card .caption {
+  padding: 1rem;
+  font-size: 0.88rem;
+  color: #ccc;
+  text-align: center;
+  font-weight: 500;
+  border-top: 1px solid rgba(255,255,255,0.04);
+}
+
+.quote-card {
+  background: linear-gradient(135deg, rgba(155, 93, 229, 0.08) 0%, rgba(201, 168, 76, 0.05) 100%);
+  border: 1px solid rgba(155, 93, 229, 0.2);
+  padding: 2.5rem;
+  border-radius: 14px;
+  text-align: center;
+  margin: 3rem 0;
+  position: relative;
+}
+
+.quote-card .quote-mark {
+  font-family: var(--font-display);
+  font-size: 5rem;
+  font-weight: 900;
+  color: var(--primary);
+  line-height: 0.7;
+  opacity: 0.4;
+  position: absolute;
+  top: 1rem;
+  left: 1.5rem;
+}
+
+.quote-card blockquote {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-style: italic;
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  color: #e8e8e8;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.quote-card cite {
+  color: var(--gold);
+  font-style: normal;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.cta-center { text-align: center; margin-top: 2rem; }
+
+/* ============================================
+   LOJA
+============================================ */
+.loja { background: var(--bg-alt-1); }
+
+.loja-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+}
+
+.product-card {
+  background: var(--bg-alt-2);
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-purple);
+  border-color: rgba(155, 93, 229, 0.3);
+}
+
+.product-img {
+  aspect-ratio: 1/1;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1f1f1f 0%, #2a2a2a 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gray);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: 0.05em;
+  position: relative;
+}
+
+.product-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-img img { transform: scale(1.05); }
+
+.product-info {
+  padding: 1.25rem;
+  text-align: center;
+}
+
+.product-info h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.product-tag {
+  display: inline-block;
+  background: rgba(201, 168, 76, 0.12);
+  color: var(--gold-light);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.25rem 0.7rem;
+  border-radius: 99px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.tagline-big {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(1.5rem, 3.5vw, 2.5rem);
+  text-align: center;
+  color: #ddd;
+  margin: 3rem auto 2rem;
+  max-width: 700px;
+  letter-spacing: -0.02em;
+}
+
+.tagline-big span {
+  background: linear-gradient(135deg, var(--primary-light), var(--gold));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ============================================
+   MÉTODO
+============================================ */
+.metodo { background: var(--bg); }
+
+.metodo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.metodo-content { padding: 1rem 0; }
+
+.metodo-logo {
+  max-width: 320px;
+  margin-bottom: 1.5rem;
+  filter: drop-shadow(0 10px 30px rgba(155, 93, 229, 0.25));
+}
+
+.metodo-logo img { width: 100%; height: auto; display: block; }
+
+.checklist {
+  margin: 1.5rem 0 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 0.97rem;
+  color: #e0e0e0;
+}
+
+.checklist .check-icon {
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.price-block {
+  padding: 1.75rem 0;
+  margin: 1rem 0 1.5rem;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.price-old {
+  text-decoration: line-through;
+  color: var(--gray);
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.price-new {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(2.25rem, 5vw, 3rem);
+  color: var(--gold);
+  line-height: 1;
+}
+
+.price-info {
+  color: var(--gray);
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.metodo-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+/* ============================================
+   PLANILHA PERSONALIZADA
+============================================ */
+.planilha { background: var(--bg-alt-2); }
+
+.planilha-content { max-width: 800px; margin: 0 auto 3rem; text-align: center; }
+
+.whatsapp-mockups {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+}
+
+.phone-frame {
+  background: linear-gradient(135deg, #1a1a1a 0%, #0d0d0d 100%);
+  border: 2px solid rgba(255,255,255,0.08);
+  border-radius: 28px;
+  padding: 0.75rem;
+  box-shadow: 0 20px 50px -20px rgba(0,0,0,0.6);
+  position: relative;
+}
+
+.phone-frame::before {
+  content: '';
+  display: block;
+  position: absolute;
+  top: 0.4rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 6px;
+  background: #000;
+  border-radius: 3px;
+}
+
+.phone-screen {
+  background: #0f0f0f;
+  border-radius: 20px;
+  padding: 1.5rem 0.85rem 1rem;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.chat-msg {
+  background: rgba(37, 211, 102, 0.12);
+  border: 1px solid rgba(37, 211, 102, 0.25);
+  padding: 0.6rem 0.85rem;
+  border-radius: 12px 12px 12px 4px;
+  font-size: 0.82rem;
+  color: #d0d0d0;
+  line-height: 1.5;
+  max-width: 92%;
+}
+
+.chat-msg.right {
+  background: rgba(155, 93, 229, 0.12);
+  border-color: rgba(155, 93, 229, 0.25);
+  border-radius: 12px 12px 4px 12px;
+  align-self: flex-end;
+}
+
+.chat-msg .time {
+  display: block;
+  color: var(--gray);
+  font-size: 0.7rem;
+  margin-top: 0.25rem;
+  text-align: right;
+}
+
+.planilha-cta { text-align: center; }
+
+/* ============================================
+   MENTORIA
+============================================ */
+.mentoria {
+  background: var(--bg);
+  background-image: radial-gradient(ellipse 60% 40% at 50% 0%, rgba(155, 93, 229, 0.08), transparent 70%);
+}
+
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin: 2.5rem 0 3rem;
+}
+
+.pillar {
+  text-align: center;
+  padding: 2rem 1.25rem;
+  background: rgba(255,255,255,0.02);
+  border-radius: 14px;
+  border: 1px solid rgba(155, 93, 229, 0.15);
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+.pillar:hover {
+  transform: translateY(-4px);
+  border-color: rgba(155, 93, 229, 0.35);
+}
+
+.pillar-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 1.25rem;
+  background: linear-gradient(135deg, rgba(155, 93, 229, 0.15) 0%, rgba(201, 168, 76, 0.1) 100%);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.pillar h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.75rem;
+  color: var(--white);
+}
+
+.pillar p { color: var(--gray); font-size: 0.92rem; }
+
+/* ============================================
+   PARCERIAS
+============================================ */
+.parcerias { background: var(--bg-alt-1); }
+
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1.5rem;
+  margin: 2.5rem 0 3rem;
+}
+
+.partner {
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: var(--gray);
+  filter: grayscale(100%);
+  transition: filter 0.4s, transform 0.3s, color 0.3s, border-color 0.3s;
+  text-align: center;
+  padding: 1rem;
+  cursor: default;
+}
+
+.partner:hover {
+  filter: grayscale(0%);
+  color: var(--white);
+  border-color: rgba(155, 93, 229, 0.35);
+  transform: scale(1.06);
+}
+
+.coupon-cta { text-align: center; }
+
+.coupon-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: white;
+  padding: 0.95rem 1.75rem;
+  border-radius: 99px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: transform 0.25s, box-shadow 0.25s;
+  border: none;
+}
+
+.coupon-button:hover {
+  transform: scale(1.04);
+  box-shadow: var(--shadow-purple);
+}
+
+.coupon-modal {
+  display: none;
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  background: rgba(155, 93, 229, 0.06);
+  border: 1px dashed rgba(155, 93, 229, 0.4);
+  border-radius: 12px;
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.coupon-modal.active { display: block; animation: fadeUp 0.4s ease both; }
+
+.coupon-modal .label-small {
+  font-size: 0.75rem;
+  color: var(--gray);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.5rem;
+}
+
+.coupon-modal .code {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 1.6rem;
+  color: var(--gold);
+  letter-spacing: 0.1em;
+  margin-bottom: 0.75rem;
+}
+
+.coupon-modal .desc {
+  font-size: 0.88rem;
+  color: #ccc;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ============================================
+   FOOTER
+============================================ */
+.footer {
+  background: var(--bg-footer);
+  padding: 4rem 0 2rem;
+  border-top: 1px solid rgba(255,255,255,0.04);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.footer-brand h3 {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+  background: var(--gradient-border);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.footer-brand p {
+  color: var(--gray);
+  font-size: 0.93rem;
+  max-width: 340px;
+}
+
+.footer-col h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--white);
+}
+
+.footer-col ul li { margin-bottom: 0.6rem; }
+
+.footer-col a {
+  color: var(--gray);
+  font-size: 0.88rem;
+  transition: color 0.2s;
+}
+
+.footer-col a:hover { color: var(--primary-light); }
+
+.social-icons {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.social-icons a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: all 0.25s;
+}
+
+.social-icons a:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  transform: translateY(-3px);
+}
+
+.social-icons svg { width: 18px; height: 18px; fill: var(--white); }
+
+.footer-bottom {
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255,255,255,0.05);
+  text-align: center;
+  color: var(--gray);
+  font-size: 0.83rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer-bottom a { color: var(--primary-light); transition: color 0.2s; }
+.footer-bottom a:hover { color: var(--gold); }
+
+/* ============================================
+   WHATSAPP STICKY
+============================================ */
+.whats-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--whats);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+  animation: pulse 2.2s infinite;
+  transition: transform 0.25s;
+}
+
+.whats-float:hover { transform: scale(1.08); }
+.whats-float svg { width: 30px; height: 30px; fill: white; }
+
+.whats-float .tooltip {
+  position: absolute;
+  right: 70px;
+  background: rgba(13, 13, 13, 0.95);
+  color: white;
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(10px);
+  pointer-events: none;
+  transition: opacity 0.25s, transform 0.25s;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.whats-float:hover .tooltip {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5), 0 6px 20px rgba(37, 211, 102, 0.4); }
+  70% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0), 0 6px 20px rgba(37, 211, 102, 0.4); }
+  100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0), 0 6px 20px rgba(37, 211, 102, 0.4); }
+}
+
+/* ============================================
+   RESPONSIVE
+============================================ */
+@media (max-width: 1024px) {
+  .partners-grid { grid-template-columns: repeat(3, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: 1 / -1; }
+}
+
+@media (max-width: 768px) {
+  section { padding: 3.5rem 0; }
+  .nav-menu { display: none; }
+  .hamburger { display: block; }
+  .btn-whats-header { display: none; }
+
+  .hero { padding-top: 6rem; padding-bottom: 3rem; min-height: auto; }
+  .hero-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .hero-photo { max-width: 360px; margin: 0 auto; order: -1; }
+  .hero h1 { font-size: 2rem; }
+  .hero-ctas { flex-direction: column; }
+  .hero-ctas .btn { width: 100%; }
+  .hero-stats { gap: 0.5rem; }
+
+  .sobre-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .sobre-photo { max-width: 320px; margin: 0 auto; }
+
+  .feature-list { grid-template-columns: 1fr; }
+  .cards-3, .loja-grid { grid-template-columns: 1fr; }
+  .quote-card { padding: 2rem 1.5rem; }
+
+  .metodo-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .metodo-cards { grid-template-columns: 1fr; }
+
+  .whatsapp-mockups { grid-template-columns: 1fr; }
+
+  .pillars { grid-template-columns: 1fr; }
+
+  .partners-grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+
+  .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+
+  .counters { grid-template-columns: 1fr; gap: 1.25rem; }
+}
+
+@media (max-width: 480px) {
+  .container { padding: 0 1rem; }
+  h2 { font-size: 1.6rem; }
+  .hero h1 { font-size: 1.85rem; }
+  .price-new { font-size: 2.25rem; }
+  .whats-float { width: 54px; height: 54px; bottom: 18px; right: 18px; }
+  .whats-float svg { width: 26px; height: 26px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================
+     HEADER
+============================================ -->
+<header class="header" id="header">
+  <div class="container nav">
+    <a href="#home" class="logo">J.A</a>
+    <ul class="nav-menu">
+      <li><a href="#home">Início</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#consultoria">Consultoria</a></li>
+      <li><a href="#loja">Loja</a></li>
+      <li><a href="#metodo">Método J.A Crew</a></li>
+      <li><a href="#planilha-treino">Planilha</a></li>
+      <li><a href="#mentoria">Mentoria</a></li>
+      <li><a href="#parcerias">Parcerias</a></li>
+    </ul>
+    <div class="nav-right">
+      <a class="btn-whats-header" href="https://api.whatsapp.com/send?phone=5542999041645&text=Olá. Gostaria de mais informações sobre sua consultoria online!" target="_blank" rel="noopener">📲 Falar no WhatsApp</a>
+      <div class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu overlay -->
+<nav class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <a href="#home">Início</a>
+  <a href="#sobre">Sobre</a>
+  <a href="#consultoria">Consultoria</a>
+  <a href="#loja">Loja</a>
+  <a href="#metodo">Método J.A Crew</a>
+  <a href="#planilha-treino">Planilha</a>
+  <a href="#mentoria">Mentoria</a>
+  <a href="#parcerias">Parcerias</a>
+</nav>
+
+<!-- ============================================
+     HERO
+============================================ -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <div class="badge hidden">✦ Personal Trainer • Especialista Feminino • Guarapuava/PR</div>
+      <h1 id="heroTitle">Transforme seu corpo com quem entende da sua <span class="highlight">jornada</span></h1>
+      <p class="hero-sub hidden">Consultoria online e presencial para mulheres que querem resultados reais — com método, ciência e acompanhamento próximo.</p>
+      <div class="hero-ctas hidden">
+        <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=5542999041645&text=Olá. Gostaria de mais informações sobre sua consultoria online!" target="_blank" rel="noopener">Quero minha consultoria →</a>
+        <a class="btn btn-outline" href="#metodo">Ver meus produtos</a>
+      </div>
+      <div class="hero-stats hidden">
+        <div class="stat-block">
+          <div class="num">200+</div>
+          <div class="label">Alunas</div>
+        </div>
+        <div class="stat-block">
+          <div class="num">4 anos</div>
+          <div class="label">Experiência</div>
+        </div>
+        <div class="stat-block">
+          <div class="num">97%</div>
+          <div class="label">Satisfação</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-photo hidden">
+      <img src="assets/JOAO-115.jpg" alt="João Augusto - Personal Trainer Guarapuava" />
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     SOBRE
+============================================ -->
+<section class="sobre" id="sobre">
+  <div class="container">
+    <div class="sobre-grid">
+      <div class="sobre-photo hidden">
+        <img src="assets/JOAO-117.jpg" alt="João Augusto - Sobre" />
+      </div>
+      <div class="sobre-content">
+        <div class="badge hidden">Sobre mim</div>
+        <h2 class="hidden">Quem está por trás dos seus resultados</h2>
+        <p class="hidden">Sou João Augusto, Personal Trainer formado em Educação Física pela Uniguairacá em 2021. Há mais de quatro anos ajudo mulheres de Guarapuava e de todo o Brasil a transformarem o corpo e a relação que têm com o treino.</p>
+        <p class="hidden">Meu trabalho é estruturado em método, ciência e atenção individual. Cada planejamento é feito sob medida, respeitando o seu momento, sua rotina e seus objetivos — sem promessas mágicas, com foco em consistência e evolução real.</p>
+        <p class="hidden">Hoje atendo presencialmente em Guarapuava e online em todo o país, com especial dedicação ao público feminino que busca hipertrofia, foco em glúteos e coxas, e mais qualidade de vida.</p>
+
+        <div class="credentials hidden">
+          <span class="pill">🎓 Ed. Física – Uniguairacá 2021</span>
+          <span class="pill">💪 Especialista em Treino Feminino</span>
+          <span class="pill">📍 Guarapuava, PR</span>
+        </div>
+
+        <div class="counters hidden">
+          <div class="counter-item">
+            <div class="counter" data-target="200" data-suffix="+">0</div>
+            <div class="label">Alunas Atendidas</div>
+          </div>
+          <div class="counter-item">
+            <div class="counter" data-target="4" data-suffix="+">0</div>
+            <div class="label">Anos de Experiência</div>
+          </div>
+          <div class="counter-item">
+            <div class="counter" data-target="97" data-suffix="%">0</div>
+            <div class="label">Satisfação</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     CONSULTORIA
+============================================ -->
+<section class="consultoria" id="consultoria">
+  <div class="container">
+    <div class="section-header">
+      <div class="badge hidden">Atendimento individual</div>
+      <h2 class="hidden">Consultoria Personalizada</h2>
+      <p class="hidden">Um treino feito sob medida para o seu corpo, sua rotina e seus objetivos. Acompanhamento próximo, ajustes contínuos e foco total no seu resultado.</p>
+    </div>
+
+    <div class="feature-list">
+      <div class="feature-item hidden"><span class="check">✓</span><span>Treino personalizado</span></div>
+      <div class="feature-item hidden"><span class="check">✓</span><span>Acompanhamento semanal</span></div>
+      <div class="feature-item hidden"><span class="check">✓</span><span>Ajustes contínuos</span></div>
+      <div class="feature-item hidden"><span class="check">✓</span><span>Suporte via WhatsApp</span></div>
+    </div>
+
+    <div class="cards-3">
+      <div class="result-card hidden">
+        <div class="img-box"><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&q=80&auto=format&fit=crop" alt="Resultado aluna 1" loading="lazy" /></div>
+        <div class="caption">Marina, 28 anos — 6 meses de consultoria</div>
+      </div>
+      <div class="result-card hidden">
+        <div class="img-box"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80&auto=format&fit=crop" alt="Resultado aluna 2" loading="lazy" /></div>
+        <div class="caption">Bianca, 32 anos — 4 meses de consultoria</div>
+      </div>
+      <div class="result-card hidden">
+        <div class="img-box"><img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=600&q=80&auto=format&fit=crop" alt="Resultado aluna 3" loading="lazy" /></div>
+        <div class="caption">Camila, 35 anos — 8 meses de consultoria</div>
+      </div>
+    </div>
+
+    <div class="quote-card hidden">
+      <div class="quote-mark">"</div>
+      <blockquote>O João mudou completamente minha forma de treinar. Hoje me sinto mais forte, mais segura e finalmente vejo resultado no espelho — sem dietas malucas, só consistência e método.</blockquote>
+      <cite>— Aluna da Consultoria J.A</cite>
+    </div>
+
+    <div class="cta-center hidden">
+      <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=5542999041645&text=Olá. Gostaria de mais informações sobre sua consultoria online!" target="_blank" rel="noopener">Quero começar minha transformação →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     LOJA
+============================================ -->
+<section class="loja" id="loja">
+  <div class="container">
+    <div class="section-header">
+      <div class="badge gold hidden">Streetwear fitness</div>
+      <h2 class="hidden">Bem Alimentado — Vista o que você é</h2>
+      <p class="hidden">Mais do que roupa: é identidade, é movimento, é pertencer a algo maior.</p>
+    </div>
+
+    <div class="loja-grid">
+      <div class="product-card hidden">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=600&q=80&auto=format&fit=crop" alt="Camiseta Oversized Preta" loading="lazy" /></div>
+        <div class="product-info">
+          <h3>Camiseta Oversized Preta</h3>
+          <span class="product-tag">Drop disponível</span>
+        </div>
+      </div>
+      <div class="product-card hidden">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&q=80&auto=format&fit=crop" alt="Moletom Bem Alimentado" loading="lazy" /></div>
+        <div class="product-info">
+          <h3>Moletom Bem Alimentado</h3>
+          <span class="product-tag">Drop disponível</span>
+        </div>
+      </div>
+      <div class="product-card hidden">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1623091410901-00e2d268901f?w=600&q=80&auto=format&fit=crop" alt="Top Cropped Feminino" loading="lazy" /></div>
+        <div class="product-info">
+          <h3>Top Cropped Feminino</h3>
+          <span class="product-tag">Drop disponível</span>
+        </div>
+      </div>
+      <div class="product-card hidden">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80&auto=format&fit=crop" alt="Regata Performance" loading="lazy" /></div>
+        <div class="product-info">
+          <h3>Regata Performance</h3>
+          <span class="product-tag">Drop disponível</span>
+        </div>
+      </div>
+      <div class="product-card hidden">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=600&q=80&auto=format&fit=crop" alt="Legging Premium" loading="lazy" /></div>
+        <div class="product-info">
+          <h3>Legging Premium</h3>
+          <span class="product-tag">Drop disponível</span>
+        </div>
+      </div>
+      <div class="product-card hidden">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&q=80&auto=format&fit=crop" alt="Camiseta Manga Longa" loading="lazy" /></div>
+        <div class="product-info">
+          <h3>Camiseta Manga Longa</h3>
+          <span class="product-tag">Drop disponível</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="tagline-big hidden">Pertença ao <span>que te move</span>.</p>
+
+    <div class="cta-center hidden">
+      <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=5542999041645&text=Olá, quero vestir o movimento e conhecer todos os DROPs do Bem Alimentado!" target="_blank" rel="noopener">Ver coleção completa no WhatsApp →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     MÉTODO J.A CREW
+============================================ -->
+<section class="metodo" id="metodo">
+  <div class="container">
+    <div class="metodo-grid">
+      <div class="metodo-content">
+        <div class="badge gold hidden">🔥 MAIS VENDIDO</div>
+        <div class="metodo-logo hidden">
+          <img src="assets/Logo%20Horizontal%20Laranja.png" alt="J.A CREW" />
+        </div>
+        <h2 class="hidden">Método J.A Crew — Glúteos &amp; Coxas</h2>
+        <p class="section-subtitle hidden">Desenvolvido especialmente para mulheres que querem transformar o shape de forma inteligente — sem perder tempo com treinos genéricos.</p>
+
+        <ul class="checklist">
+          <li class="hidden"><span class="check-icon">✓</span>Planilha completa de hipertrofia</li>
+          <li class="hidden"><span class="check-icon">✓</span>Foco real em glúteos e coxas</li>
+          <li class="hidden"><span class="check-icon">✓</span>Organização simples e prática</li>
+          <li class="hidden"><span class="check-icon">✓</span>Baseado em ciência e periodização</li>
+          <li class="hidden"><span class="check-icon">✓</span>Exercícios com vídeo demonstrativo</li>
+          <li class="hidden"><span class="check-icon">✓</span>Atualizações vitalícias do método</li>
+        </ul>
+
+        <div class="price-block hidden">
+          <div class="price-old">De R$ 147,00 por</div>
+          <div class="price-new">R$ 97,00</div>
+          <div class="price-info">Pagamento único · acesso imediato</div>
+        </div>
+
+        <a class="btn btn-gold btn-block hidden" href="https://api.whatsapp.com/send?phone=5542999041645&text=Olá! Quero garantir o Método J.A Crew por R$ 97,00." target="_blank" rel="noopener">Garantir minha planilha agora — R$ 97,00</a>
+      </div>
+
+      <div class="metodo-cards">
+        <div class="result-card hidden">
+          <div class="img-box"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&q=80&auto=format&fit=crop" alt="Resultado método J.A Crew" loading="lazy" /></div>
+          <div class="caption">Glúteos &amp; coxas em 90 dias</div>
+        </div>
+        <div class="result-card hidden">
+          <div class="img-box"><img src="https://images.unsplash.com/photo-1550345332-09e3ac987658?w=600&q=80&auto=format&fit=crop" alt="Resultado método J.A Crew" loading="lazy" /></div>
+          <div class="caption">Shape feminino em 120 dias</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     PLANILHA PERSONALIZADA
+============================================ -->
+<section class="planilha" id="planilha-treino">
+  <div class="container">
+    <div class="planilha-content section-header">
+      <div class="badge hidden">Plano sob medida</div>
+      <h2 class="hidden">Planilha de Treino Personalizada</h2>
+      <p class="hidden">Para quem quer evoluir com método, sem gastar uma fortuna. Um planejamento feito do zero para você — considerando objetivo, rotina, equipamentos disponíveis e nível de experiência.</p>
+    </div>
+
+    <div class="whatsapp-mockups">
+      <div class="phone-frame hidden">
+        <div class="phone-screen">
+          <div class="chat-msg">Joãão muito obrigada pela planilha 😍 ela ficou perfeita pra minha rotina<span class="time">10:42</span></div>
+          <div class="chat-msg right">Que bom que gostou, Camila! Qualquer ajuste me avisa 💪<span class="time">10:45</span></div>
+          <div class="chat-msg">Já no primeiro mês senti diferença ❤️<span class="time">10:46</span></div>
+        </div>
+      </div>
+      <div class="phone-frame hidden">
+        <div class="phone-screen">
+          <div class="chat-msg">Indiquei pra duas amigas, vc é o melhor!<span class="time">14:20</span></div>
+          <div class="chat-msg right">Obrigado pela confiança 🙏 essa é a melhor recompensa<span class="time">14:22</span></div>
+          <div class="chat-msg">Vou continuar até o final do ano, com certeza<span class="time">14:23</span></div>
+        </div>
+      </div>
+      <div class="phone-frame hidden">
+        <div class="phone-screen">
+          <div class="chat-msg">A planilha ficou exatamente como precisava 👏<span class="time">09:15</span></div>
+          <div class="chat-msg right">Fiz pensando na sua rotina, fico feliz que se encaixou 💜<span class="time">09:18</span></div>
+          <div class="chat-msg">Tô amando treinar de novo!<span class="time">09:19</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="planilha-content hidden" style="text-align:center;">
+      <div class="price-block" style="display:inline-block; padding: 1.25rem 2rem; border-radius:12px; background:rgba(201,168,76,0.06); border:1px solid rgba(201,168,76,0.25);">
+        <div class="price-new">R$ 150,00</div>
+        <div class="price-info">Planilha completa · ajustes inclusos</div>
+      </div>
+    </div>
+
+    <div class="planilha-cta hidden" style="margin-top:1.5rem;">
+      <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=5542999041645&text=Olá! Quero uma planilha de treino personalizada por R$ 150,00." target="_blank" rel="noopener">Quero minha planilha personalizada →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     MENTORIA
+============================================ -->
+<section class="mentoria" id="mentoria">
+  <div class="container">
+    <div class="section-header">
+      <div class="badge gold hidden">Para Profissionais da Área</div>
+      <h2 class="hidden">Mentoria para Personal Trainers</h2>
+      <p class="hidden">Domine os fundamentos, posicione-se no mercado e aumente sua renda — com a mesma metodologia que construí ao longo dos últimos 4 anos.</p>
+    </div>
+
+    <div class="pillars">
+      <div class="pillar hidden">
+        <div class="pillar-icon">📚</div>
+        <h3>Metodologia</h3>
+        <p>Estrutura técnica para montar treinos eficientes, baseados em ciência, para qualquer perfil de aluno.</p>
+      </div>
+      <div class="pillar hidden">
+        <div class="pillar-icon">📱</div>
+        <h3>Posicionamento</h3>
+        <p>Como se mostrar no Instagram, atrair alunas e construir uma marca pessoal sólida no mercado fitness.</p>
+      </div>
+      <div class="pillar hidden">
+        <div class="pillar-icon">📈</div>
+        <h3>Resultado</h3>
+        <p>Aumente seu faturamento mensal com gestão, retenção e conversão de novas alunas.</p>
+      </div>
+    </div>
+
+    <div class="cards-3">
+      <div class="phone-frame hidden">
+        <div class="phone-screen">
+          <div class="chat-msg">Cara, em 2 meses já dobrei minhas alunas 🚀<span class="time">11:05</span></div>
+          <div class="chat-msg right">Era exatamente o objetivo! Continua nesse ritmo 💪<span class="time">11:08</span></div>
+        </div>
+      </div>
+      <div class="phone-frame hidden">
+        <div class="phone-screen">
+          <div class="chat-msg">A mentoria mudou minha visão de mercado<span class="time">16:30</span></div>
+          <div class="chat-msg right">Que orgulho de ver sua evolução 🙌<span class="time">16:32</span></div>
+        </div>
+      </div>
+      <div class="phone-frame hidden">
+        <div class="phone-screen">
+          <div class="chat-msg">Faturando 5x mais que ano passado, irmão 🙏<span class="time">08:55</span></div>
+          <div class="chat-msg right">Tu mereceu cada centavo. Vamos pra mais 💜<span class="time">09:00</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-center hidden" style="margin-top:2.5rem;">
+      <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=5542999041645&text=Quero saber mais sobre a mentoria profissional!" target="_blank" rel="noopener">Quero evoluir como profissional →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     PARCERIAS
+============================================ -->
+<section class="parcerias" id="parcerias">
+  <div class="container">
+    <div class="section-header">
+      <div class="badge hidden">Marcas que confiam no método</div>
+      <h2 class="hidden">Parcerias &amp; Marcas Parceiras</h2>
+      <p class="hidden">Conectado com as melhores marcas de Guarapuava e região.</p>
+    </div>
+
+    <div class="partners-grid">
+      <div class="partner hidden">Lacerda</div>
+      <div class="partner hidden">Mr. Smash</div>
+      <div class="partner hidden">Cookie Boleta</div>
+      <div class="partner hidden">Formetica</div>
+      <div class="partner hidden">Pavilone</div>
+      <div class="partner hidden">Edinara</div>
+    </div>
+
+    <div class="coupon-cta hidden">
+      <button class="coupon-button" id="couponBtn">🏷️ Pegar cupom Bem Alimentado</button>
+      <div class="coupon-modal" id="couponModal">
+        <div class="label-small">Seu cupom de desconto</div>
+        <div class="code">JOAO10</div>
+        <div class="desc">Use no checkout da Bem Alimentado para 10% OFF em qualquer DROP da coleção.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     FOOTER
+============================================ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/Logo%20Vertical%20Laranja.png" alt="J.A CREW" style="max-width:140px; margin-bottom:1rem; display:block;" />
+        <p>Transformando corpos e vidas em Guarapuava — com método, ciência e propósito.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#consultoria">Consultoria</a></li>
+          <li><a href="#metodo">Método J.A Crew</a></li>
+          <li><a href="#planilha-treino">Planilha</a></li>
+          <li><a href="#mentoria">Mentoria</a></li>
+          <li><a href="#parcerias">Parcerias</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contato &amp; Redes</h4>
+        <ul>
+          <li><a href="https://api.whatsapp.com/send?phone=5542999041645" target="_blank" rel="noopener">📲 (42) 99904-1645</a></li>
+          <li><a href="#">📍 Guarapuava — PR</a></li>
+        </ul>
+        <div class="social-icons">
+          <a href="https://www.instagram.com/joao.augusto_rp/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.22.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.05.41 2.22.06 1.25.07 1.65.07 4.85s0 3.6-.07 4.85c-.05 1.17-.25 1.8-.41 2.22-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.05.36-2.22.41-1.25.06-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.05-1.8-.25-2.22-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.05-.41-2.22C2.21 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.05-1.17.25-1.8.41-2.22.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.05-.36 2.22-.41C8.4 2.21 8.8 2.2 12 2.2Zm0 1.8c-3.15 0-3.52.01-4.76.07-1.07.05-1.65.23-2.04.38-.51.2-.88.44-1.27.83-.39.39-.63.76-.83 1.27-.15.39-.33.97-.38 2.04C2.66 8.48 2.65 8.85 2.65 12s.01 3.52.07 4.76c.05 1.07.23 1.65.38 2.04.2.51.44.88.83 1.27.39.39.76.63 1.27.83.39.15.97.33 2.04.38 1.24.06 1.61.07 4.76.07s3.52-.01 4.76-.07c1.07-.05 1.65-.23 2.04-.38.51-.2.88-.44 1.27-.83.39-.39.63-.76.83-1.27.15-.39.33-.97.38-2.04.06-1.24.07-1.61.07-4.76s-.01-3.52-.07-4.76c-.05-1.07-.23-1.65-.38-2.04-.2-.51-.44-.88-.83-1.27-.39-.39-.76-.63-1.27-.83-.39-.15-.97-.33-2.04-.38C15.52 4.01 15.15 4 12 4Zm0 3.05a4.95 4.95 0 1 1 0 9.9 4.95 4.95 0 0 1 0-9.9Zm0 1.8a3.15 3.15 0 1 0 0 6.3 3.15 3.15 0 0 0 0-6.3Zm5.15-2.04a1.17 1.17 0 1 1 0 2.34 1.17 1.17 0 0 1 0-2.34Z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@JoaoAugusto_RP" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg viewBox="0 0 24 24"><path d="M23.5 6.2c-.3-1-1-1.8-2-2.1C19.6 3.5 12 3.5 12 3.5s-7.6 0-9.5.6c-1 .3-1.8 1-2 2.1C0 8.1 0 12 0 12s0 3.9.5 5.8c.3 1 1 1.8 2 2.1 1.9.6 9.5.6 9.5.6s7.6 0 9.5-.6c1-.3 1.8-1 2-2.1.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+          </a>
+          <a href="https://api.whatsapp.com/send?phone=5542999041645" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M20.5 3.5A11.5 11.5 0 0 0 3.7 18.4L2 22l3.7-1.7A11.5 11.5 0 1 0 20.5 3.5Zm-8.5 17.7a9.6 9.6 0 0 1-4.9-1.3l-.3-.2-2.2 1 1-2.1-.2-.3a9.5 9.5 0 1 1 6.6 2.9Zm5.5-7.1c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.1l-1 1.3c-.2.2-.4.2-.7.1a7.9 7.9 0 0 1-3.8-3.4c-.3-.5.3-.4.8-1.4.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4a3.3 3.3 0 0 0-1 2.4c0 1.4 1 2.7 1.2 2.9.2.2 2.1 3.3 5.1 4.6.7.3 1.3.5 1.7.7.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.4Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2025 João Augusto — Todos os direitos reservados.</div>
+      <div>Desenvolvido por <a href="https://cordiaka.com.br/" target="_blank" rel="noopener">Cordiaka</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================
+     WHATSAPP STICKY
+============================================ -->
+<a class="whats-float" href="https://api.whatsapp.com/send?phone=5542999041645&text=Olá! Vim pelo site e quero saber mais." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M20.5 3.5A11.5 11.5 0 0 0 3.7 18.4L2 22l3.7-1.7A11.5 11.5 0 1 0 20.5 3.5Zm-8.5 17.7a9.6 9.6 0 0 1-4.9-1.3l-.3-.2-2.2 1 1-2.1-.2-.3a9.5 9.5 0 1 1 6.6 2.9Zm5.5-7.1c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.1l-1 1.3c-.2.2-.4.2-.7.1a7.9 7.9 0 0 1-3.8-3.4c-.3-.5.3-.4.8-1.4.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4a3.3 3.3 0 0 0-1 2.4c0 1.4 1 2.7 1.2 2.9.2.2 2.1 3.3 5.1 4.6.7.3 1.3.5 1.7.7.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.4Z"/></svg>
+  <span class="tooltip">Fale comigo agora!</span>
+</a>
+
+<!-- ============================================
+     SCRIPT
+============================================ -->
+<script>
+/* ===== HEADER SCROLL ===== */
+const header = document.getElementById('header');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 30) header.classList.add('scrolled');
+  else header.classList.remove('scrolled');
+});
+
+/* ===== HAMBURGER / MOBILE MENU ===== */
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  mobileMenu.classList.toggle('active');
+  document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+});
+
+mobileMenu.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    hamburger.classList.remove('active');
+    mobileMenu.classList.remove('active');
+    document.body.style.overflow = '';
+  });
+});
+
+/* ===== INTERSECTION OBSERVER REVEAL ===== */
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry, idx) => {
+    if (entry.isIntersecting) {
+      const siblings = entry.target.parentElement.querySelectorAll('.hidden');
+      let position = 0;
+      siblings.forEach((el, i) => { if (el === entry.target) position = i; });
+      entry.target.style.transitionDelay = (position * 0.08) + 's';
+      entry.target.classList.add('visible');
+      entry.target.classList.remove('hidden');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.hidden').forEach(el => revealObserver.observe(el));
+
+/* ===== HERO WORD STAGGER ===== */
+function staggerHeroTitle() {
+  const title = document.getElementById('heroTitle');
+  if (!title) return;
+  // Preserva o span .highlight inteiro
+  const tempHtml = title.innerHTML;
+  const parser = new DOMParser();
+  const parsed = parser.parseFromString('<div>' + tempHtml + '</div>', 'text/html').body.firstChild;
+  const newNodes = [];
+
+  parsed.childNodes.forEach(node => {
+    if (node.nodeType === Node.TEXT_NODE) {
+      const words = node.textContent.split(/(\s+)/);
+      words.forEach(w => {
+        if (w.trim() === '') {
+          newNodes.push(document.createTextNode(w));
+        } else {
+          const span = document.createElement('span');
+          span.className = 'word';
+          span.textContent = w;
+          newNodes.push(span);
+        }
+      });
+    } else if (node.nodeType === Node.ELEMENT_NODE) {
+      const span = document.createElement('span');
+      span.className = 'word';
+      span.innerHTML = node.outerHTML;
+      newNodes.push(span);
+    }
+  });
+
+  title.innerHTML = '';
+  newNodes.forEach(n => title.appendChild(n));
+
+  const words = title.querySelectorAll('.word');
+  words.forEach((w, i) => {
+    setTimeout(() => w.classList.add('show'), 200 + i * 80);
+  });
+}
+window.addEventListener('load', staggerHeroTitle);
+
+/* ===== COUNTERS ===== */
+const counterObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const el = entry.target;
+      const target = parseInt(el.dataset.target, 10);
+      const suffix = el.dataset.suffix || '';
+      const duration = 1800;
+      const start = performance.now();
+      function step(now) {
+        const progress = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const value = Math.floor(eased * target);
+        el.textContent = value + suffix;
+        if (progress < 1) requestAnimationFrame(step);
+        else el.textContent = target + suffix;
+      }
+      requestAnimationFrame(step);
+      counterObserver.unobserve(el);
+    }
+  });
+}, { threshold: 0.4 });
+
+document.querySelectorAll('.counter').forEach(c => counterObserver.observe(c));
+
+/* ===== COUPON ===== */
+const couponBtn = document.getElementById('couponBtn');
+const couponModal = document.getElementById('couponModal');
+if (couponBtn && couponModal) {
+  couponBtn.addEventListener('click', () => {
+    couponModal.classList.toggle('active');
+  });
+}
+
+/* ===== SMOOTH SCROLL OFFSET (header fixo) ===== */
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener('click', function(e) {
+    const targetId = this.getAttribute('href');
+    if (targetId === '#' || targetId.length < 2) return;
+    const target = document.querySelector(targetId);
+    if (target) {
+      e.preventDefault();
+      const offset = 80;
+      const top = target.getBoundingClientRect().top + window.scrollY - offset;
+      window.scrollTo({ top, behavior: 'smooth' });
+    }
+  });
+});
+</script>
+
+</body>
+</html>
